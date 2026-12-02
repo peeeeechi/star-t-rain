@@ -16,7 +16,7 @@ import KenrekiLegalShell from '@/components/kenreki/KenrekiLegalShell';
 
 export const metadata: Metadata = {
   title: 'サポート | Telra（テルラ）',
-  description: '研究計画アプリ「Telra（旧名・研暦）」のサポート。最初の研究計画の立て方、時間配分、中断した研究の再開手順とお問い合わせ窓口を案内します。',
+  description: '研究計画アプリ「Telra（テルラ）」のサポート。最初の研究計画の立て方、時間配分、中断した研究の再開手順とお問い合わせ窓口を案内します。',
   alternates: {
     canonical: '/kenreki/support',
   },
@@ -62,7 +62,7 @@ const commonFaqs = [
     icon: Bell,
     question: '通知やLive Activityが表示されません。',
     answer:
-      'iPhoneの「設定」→「通知」で使用中のアプリ名（研暦またはTelra）を選び、通知が許可されているか確認してください。Live ActivityはCore Timeを開始したときに表示されます。WidgetとLive Activityの利用にはiOS 17.0以降が必要です。',
+      'iPhoneの「設定」→「通知」で「Telra」を選び、通知が許可されているか確認してください。Live ActivityはCore Timeを開始したときに表示されます。WidgetとLive Activityの利用にはiOS 17.0以降が必要です。',
   },
   {
     icon: RotateCcw,
@@ -89,7 +89,7 @@ export default function KenrekiSupportPage() {
     <KenrekiLegalShell
       eyebrow="SUPPORT"
       title="サポート"
-      lead="「研暦」はバージョン1.1.0から「Telra（テルラ）」に名前が変わりました。研暦をお使いの方は、これまでと同じApp Storeページに「アップデート」が表示されたら、そのまま更新できます。"
+      lead="Telra 1.1.0の使い方をご案内します。研究計画の立て方や時間配分、通知の設定など、知りたい項目を選んでください。"
       updated="2026年12月3日"
     >
       <section className="rounded-lg border border-[#d2e5e8] bg-white p-6 sm:p-8">

@@ -199,10 +199,9 @@ export default function KenrekiLanding() {
               論文の執筆と学会発表の準備が重なったら、今週の研究時間をどう分けますか。
               Telraでは締切ごとに時間を配り、今日進める工程からそのまま計測を始められます。
             </p>
-            <div className="mt-7 border-l-2 border-[#008494] pl-4 text-sm leading-6 text-[#315860]">
-              <p className="font-semibold text-[#164951]">Telra 1.1.0をリリースしました。</p>
-              <p>「研暦」は「Telra（テルラ）」に名前が変わりました。</p>
-            </div>
+            <p className="mt-7 border-l-2 border-[#008494] pl-4 text-sm font-semibold leading-6 text-[#164951]">
+              Telra 1.1.0をApp Storeで配信中です。
+            </p>
             <div className="mt-5 flex flex-wrap items-center gap-4">
               <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" aria-label="TelraをApp Storeで見る（新しいタブで開きます）" className="inline-flex rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008494] focus-visible:ring-offset-4">
                 <Image src="/kenreki/app-store-badge-ja.svg" alt="App Storeからダウンロード" width={136} height={50} className="h-12 w-auto" />

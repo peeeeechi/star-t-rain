@@ -47,7 +47,7 @@ export default function Footer() {
             星プラっと <ArrowUpRight size={13} />
           </Link>
           <Link href="/kenreki">
-            Telra（研暦） <ArrowUpRight size={13} />
+            Telra <ArrowUpRight size={13} />
           </Link>
         </div>
       </div>
