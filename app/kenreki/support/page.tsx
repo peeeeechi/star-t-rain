@@ -15,8 +15,8 @@ import {
 import KenrekiLegalShell from '@/components/kenreki/KenrekiLegalShell';
 
 export const metadata: Metadata = {
-  title: 'サポート | Telra（研暦）',
-  description: '研暦とTelraのサポート。最初の研究計画の立て方、時間配分、中断した研究の再開手順とお問い合わせ窓口を案内します。',
+  title: 'サポート | Telra（テルラ）',
+  description: '研究計画アプリ「Telra（旧名・研暦）」のサポート。最初の研究計画の立て方、時間配分、中断した研究の再開手順とお問い合わせ窓口を案内します。',
   alternates: {
     canonical: '/kenreki/support',
   },
@@ -89,8 +89,8 @@ export default function KenrekiSupportPage() {
     <KenrekiLegalShell
       eyebrow="SUPPORT"
       title="サポート"
-      lead="App Storeでは現在「研暦」1.0.1を配信中です。次のバージョン「Telra（テルラ）」1.1.0は審査中です。配信後は、今お使いの研暦を同じApp Storeページから更新できます。"
-      updated="2026年12月2日"
+      lead="「研暦」はバージョン1.1.0から「Telra（テルラ）」に名前が変わりました。研暦をお使いの方は、これまでと同じApp Storeページに「アップデート」が表示されたら、そのまま更新できます。"
+      updated="2026年12月3日"
     >
       <section className="rounded-lg border border-[#d2e5e8] bg-white p-6 sm:p-8">
         <h2>動作環境</h2>
@@ -112,6 +112,9 @@ export default function KenrekiSupportPage() {
             <dd>登録・ログイン不要</dd>
           </div>
         </dl>
+        <p className="mt-5">
+          <a href="https://apps.apple.com/jp/app/id6796025630">App StoreでTelraを開く</a>
+        </p>
       </section>
 
       <section id="faq" className="mt-14 scroll-mt-24">
@@ -119,7 +122,7 @@ export default function KenrekiSupportPage() {
         <h2>よくある質問</h2>
         {[
           { title: 'Telra 1.1.0の使い方', faqs: telraFaqs },
-          { title: '研暦・Telra 共通', faqs: commonFaqs },
+          { title: 'データ・通知・設定', faqs: commonFaqs },
         ].map(({ title, faqs }) => (
           <div key={title} className="mt-7">
             <h3>{title}</h3>
@@ -148,7 +151,7 @@ export default function KenrekiSupportPage() {
           ご質問、ご要望、不具合報告はメールで受け付けています。研究内容や個人情報を本文へ記載する必要はありません。
         </p>
         <a
-          href="mailto:star0cone.dev@gmail.com?subject=%E7%A0%94%E6%9A%A6%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88"
+          href="mailto:star0cone.dev@gmail.com?subject=Telra%E3%82%B5%E3%83%9D%E3%83%BC%E3%83%88"
           className="mt-6 inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-bold !text-[#14343c] !no-underline hover:bg-[#dff5f7]"
         >
           <Mail className="h-4 w-4" />

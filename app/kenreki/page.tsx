@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import KenrekiLanding from '@/components/kenreki/KenrekiLanding';
 
-const title = 'Telra（テルラ／研暦） | 研究計画と集中時間のカレンダー';
-const description = '研究計画アプリ「研暦」の次期版、Telra 1.1.0の公式ガイド。研究ごとの次の工程、締切に合わせた週の時間配分、作業の続きを残すメモを実際の画面で紹介します。';
+const title = 'Telra（テルラ） | 研究計画と集中時間のカレンダー';
+const description = 'iPhone向け研究計画アプリ「Telra（旧名・研暦）」の公式サイト。研究ごとの次の工程、締切に合わせた週の時間配分、作業の続きを残すメモを実際の画面で紹介します。';
 const icon = '/kenreki/app-icon-telra.png';
 
 export const metadata: Metadata = {

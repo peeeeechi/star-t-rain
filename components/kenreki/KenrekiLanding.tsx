@@ -200,11 +200,11 @@ export default function KenrekiLanding() {
               Telraでは締切ごとに時間を配り、今日進める工程からそのまま計測を始められます。
             </p>
             <div className="mt-7 border-l-2 border-[#008494] pl-4 text-sm leading-6 text-[#315860]">
-              <p className="font-semibold text-[#164951]">「研暦」の次期版、Telra 1.1.0はApp Storeで審査中です。</p>
-              <p>現在ダウンロードできるのは「研暦」1.0.1です。</p>
+              <p className="font-semibold text-[#164951]">Telra 1.1.0をリリースしました。</p>
+              <p>「研暦」は「Telra（テルラ）」に名前が変わりました。</p>
             </div>
             <div className="mt-5 flex flex-wrap items-center gap-4">
-              <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" aria-label="配信中の「研暦」をApp Storeで見る（新しいタブで開きます）" className="inline-flex rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008494] focus-visible:ring-offset-4">
+              <a href={appStoreUrl} target="_blank" rel="noopener noreferrer" aria-label="TelraをApp Storeで見る（新しいタブで開きます）" className="inline-flex rounded-md focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#008494] focus-visible:ring-offset-4">
                 <Image src="/kenreki/app-store-badge-ja.svg" alt="App Storeからダウンロード" width={136} height={50} className="h-12 w-auto" />
               </a>
               <a href="#features" className="text-sm font-semibold text-[#006b76] underline decoration-[#86b8b8] underline-offset-4 hover:decoration-current">1.1.0の新機能を見る</a>
@@ -476,14 +476,14 @@ export default function KenrekiLanding() {
       <section className="bg-[#082a33] px-4 py-16 text-white sm:px-6 md:py-20">
         <div className="mx-auto flex max-w-7xl flex-col justify-between gap-8 md:flex-row md:items-center">
           <div>
-            <p className="text-sm font-bold text-[#81dce2]">現在の配信版 · 1.0.1</p>
-            <h2 className="mt-3 text-3xl font-semibold tracking-normal">研暦をApp Storeで見る</h2>
+            <p className="text-sm font-bold text-[#81dce2]">iPhoneアプリ · 無料</p>
+            <h2 className="mt-3 text-3xl font-semibold tracking-normal">Telraをダウンロード</h2>
           </div>
           <a
             href={appStoreUrl}
             target="_blank"
             rel="noopener noreferrer"
-            aria-label="配信中の研暦をApp Storeで表示（新しいタブで開きます）"
+            aria-label="TelraをApp Storeで見る（新しいタブで開きます）"
             className="inline-flex h-[50px] w-fit items-center gap-2 rounded-md bg-white px-5 text-sm font-bold text-[#12333b] transition-colors hover:bg-[#dff5f7] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#56d6df] focus-visible:ring-offset-4 focus-visible:ring-offset-[#082a33]"
           >
             App Storeで見る
