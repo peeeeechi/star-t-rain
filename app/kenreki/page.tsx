@@ -1,34 +1,20 @@
 import type { Metadata } from 'next';
 import KenrekiLanding from '@/components/kenreki/KenrekiLanding';
 
+const title = 'Telra（テルラ／研暦） | 研究計画と集中時間のカレンダー';
+const description = '研究計画アプリ「研暦」の次期版、Telra 1.1.0の公式ガイド。研究ごとの次の工程、締切に合わせた週の時間配分、作業の続きを残すメモを実際の画面で紹介します。';
+const icon = '/kenreki/app-icon-telra.png';
+
 export const metadata: Metadata = {
-  title: '研暦 | 研究時間を守る計画・進捗カレンダー',
-  description:
-    '締切から研究工程を逆算し、Core Timeの予定と実績、カレンダー、成果メモをつなぐiPhoneアプリ「研暦」の公式ページです。',
-  keywords: ['研究', 'カレンダー', '進捗管理', '締切', '論文', '大学院', '時間管理', '計画', '振り返り'],
-  alternates: {
-    canonical: '/kenreki',
-  },
+  title,
+  description,
+  keywords: ['Telra', 'テルラ', '研暦', '研究計画', 'カレンダー', '締切', '論文', '時間管理'],
+  alternates: { canonical: '/kenreki' },
   openGraph: {
-    title: '研暦 | 研究時間を守る計画・進捗カレンダー',
-    description: '締切から逆算し、研究のための時間を守り、実績と成果を次の計画につなげるiPhoneアプリ。',
-    url: '/kenreki',
-    type: 'website',
-    images: [
-      {
-        url: '/kenreki/app-icon.png',
-        width: 1024,
-        height: 1024,
-        alt: '研暦',
-      },
-    ],
+    title, description, url: '/kenreki', type: 'website',
+    images: [{ url: icon, width: 1024, height: 1024, alt: 'Telraのアプリアイコン' }],
   },
-  twitter: {
-    card: 'summary',
-    title: '研暦 | 研究時間を守る計画・進捗カレンダー',
-    description: '締切、Core Time、実績、成果メモをひとつの暦につなぐiPhoneアプリ。',
-    images: ['/kenreki/app-icon.png'],
-  },
+  twitter: { card: 'summary', title, description, images: [icon] },
 };
 
 export default function KenrekiPage() {

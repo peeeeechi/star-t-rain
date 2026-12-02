@@ -1,24 +1,51 @@
 import type { Metadata } from 'next';
 import {
   Bell,
+  BookOpen,
+  CalendarClock,
   CalendarDays,
   Database,
   Mail,
   RotateCcw,
+  SlidersHorizontal,
   Smartphone,
+  Timer,
   Wrench,
 } from 'lucide-react';
 import KenrekiLegalShell from '@/components/kenreki/KenrekiLegalShell';
 
 export const metadata: Metadata = {
-  title: 'サポート | 研暦',
-  description: '研究計画・進捗カレンダー「研暦」の動作環境、よくある質問、不具合報告・お問い合わせ窓口です。',
+  title: 'サポート | Telra（研暦）',
+  description: '研暦とTelraのサポート。最初の研究計画の立て方、時間配分、中断した研究の再開手順とお問い合わせ窓口を案内します。',
   alternates: {
     canonical: '/kenreki/support',
   },
 };
 
-const faqs = [
+const telraFaqs = [
+  {
+    icon: Timer,
+    question: '最初の30分を予定に入れるには？',
+    answer: '初回設定で「自分の計画を始める」を選び、計画名と締切を入力します。「最初の30分」に作業を書き、候補の時刻を選んで「最初の30分を予定に入れる」をタップします。「サンプルで試す」を選ぶと、申請書と論文の2件の研究計画で操作を試せます。',
+  },
+  {
+    icon: BookOpen,
+    question: '次に同じ工程を進めるときのためにメモを残せますか？',
+    answer: '「今日」で「完了して記録」を開き、「Backcast ステップ」で工程を選びます。「次回はここから」に続きの作業を書いて「完了を記録」をタップしてください。次に同じ工程の予定を開くと「前回からの続き」にメモが表示されます。',
+  },
+  {
+    icon: SlidersHorizontal,
+    question: '複数の締切に今週の研究時間を配るには？',
+    answer: '進行中の締切が2件以上あると、「週の計画」に「研究時間の配分」が表示されます。「時間配分を調整」を開き、締切ごとの＋・−で15分ずつ調整します。候補の日時を確認し、「○件を予定に追加」をタップしてください。',
+  },
+  {
+    icon: CalendarClock,
+    question: '中断した研究の残り時間だけを振り替えるには？',
+    answer: '一時停止したまま予定の終了時刻を過ぎたら、「週の計画」の「週の回復プラン」で「候補を作成」をタップします。実施した分数と残りの作業の移動先を確認し、「この候補で振り替える」を選びます。実績は元の日に残ります。',
+  },
+];
+
+const commonFaqs = [
   {
     icon: Database,
     question: '機種変更後も研究計画を引き継げますか？',
@@ -29,13 +56,13 @@ const faqs = [
     icon: CalendarDays,
     question: '端末カレンダーの予定はすべて取り込まれますか？',
     answer:
-      'いいえ。同期するカレンダー、対象期間、予定名のキーワードやタグを利用者が選び、条件に一致した予定だけを端末内へ取り込みます。研暦から端末カレンダーの予定を作成、変更、削除することはありません。',
+      '同期するカレンダー、対象期間、予定名のキーワードやタグを選びます。条件に一致した予定だけを端末内へ取り込みます。端末カレンダーとの連携は読み取り専用です。',
   },
   {
     icon: Bell,
     question: '通知やLive Activityが表示されません。',
     answer:
-      'iPhoneの「設定」→「通知」→「研暦」で通知が許可されているか確認してください。Live ActivityはCore Timeを開始したときに表示されます。Widgetと対話型Live Activityの一部機能にはiOS 17.0以降が必要です。',
+      'iPhoneの「設定」→「通知」で使用中のアプリ名（研暦またはTelra）を選び、通知が許可されているか確認してください。Live ActivityはCore Timeを開始したときに表示されます。WidgetとLive Activityの利用にはiOS 17.0以降が必要です。',
   },
   {
     icon: RotateCcw,
@@ -47,7 +74,7 @@ const faqs = [
     icon: Smartphone,
     question: '画面が見切れる、Widgetが更新されない場合は？',
     answer:
-      'アプリを一度終了して再起動し、iOSと研暦が最新の状態か確認してください。Widgetはホーム画面から一度削除して追加し直すと改善する場合があります。',
+      'アプリを一度終了して再起動し、iOSとアプリが最新の状態か確認してください。Widgetはホーム画面から一度削除して追加し直すと改善する場合があります。',
   },
   {
     icon: Wrench,
@@ -62,8 +89,8 @@ export default function KenrekiSupportPage() {
     <KenrekiLegalShell
       eyebrow="SUPPORT"
       title="サポート"
-      lead="研暦の動作環境、データの保存、カレンダー連携、通知に関する案内をまとめています。"
-      updated="2026年7月29日"
+      lead="App Storeでは現在「研暦」1.0.1を配信中です。次のバージョン「Telra（テルラ）」1.1.0は審査中です。配信後は、今お使いの研暦を同じApp Storeページから更新できます。"
+      updated="2026年12月2日"
     >
       <section className="rounded-lg border border-[#d2e5e8] bg-white p-6 sm:p-8">
         <h2>動作環境</h2>
@@ -78,7 +105,7 @@ export default function KenrekiSupportPage() {
           </div>
           <div>
             <dt>Widget・Live Activity</dt>
-            <dd>一部の対話機能はiOS 17.0以降</dd>
+            <dd>iOS 17.0以降</dd>
           </div>
           <div>
             <dt>アカウント</dt>
@@ -90,20 +117,28 @@ export default function KenrekiSupportPage() {
       <section id="faq" className="mt-14 scroll-mt-24">
         <p className="section-label">FAQ</p>
         <h2>よくある質問</h2>
-        <div className="mt-7 divide-y divide-[#d2e5e8] border-y border-[#d2e5e8]">
-          {faqs.map((faq) => (
-            <details key={faq.question} className="group bg-transparent">
-              <summary className="flex cursor-pointer list-none items-center gap-4 py-5 font-semibold text-[#14343c]">
-                <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-[#e4f5f7] text-[#007d8c]">
-                  <faq.icon className="h-4 w-4" />
-                </span>
-                <span className="flex-1">{faq.question}</span>
-                <span className="text-xl font-normal text-[#789097] group-open:rotate-45">+</span>
-              </summary>
-              <p className="pb-6 pl-[3.25rem] text-sm leading-7 text-[#58737a]">{faq.answer}</p>
-            </details>
-          ))}
-        </div>
+        {[
+          { title: 'Telra 1.1.0の使い方', faqs: telraFaqs },
+          { title: '研暦・Telra 共通', faqs: commonFaqs },
+        ].map(({ title, faqs }) => (
+          <div key={title} className="mt-7">
+            <h3>{title}</h3>
+            <div className="mt-3 divide-y divide-[#d2e5e8] border-y border-[#d2e5e8]">
+              {faqs.map((faq) => (
+                <details key={faq.question} className="group bg-transparent">
+                  <summary className="flex cursor-pointer list-none items-center gap-4 py-5 font-semibold text-[#14343c]">
+                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-md bg-[#e4f5f7] text-[#007d8c]">
+                      <faq.icon className="h-4 w-4" />
+                    </span>
+                    <span className="flex-1">{faq.question}</span>
+                    <span className="text-xl font-normal text-[#789097] group-open:rotate-45">+</span>
+                  </summary>
+                  <p className="pb-6 pl-[3.25rem] text-sm leading-7 text-[#58737a]">{faq.answer}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        ))}
       </section>
 
       <section id="contact" className="mt-14 scroll-mt-24 rounded-lg bg-[#082a33] p-6 text-white sm:p-8">

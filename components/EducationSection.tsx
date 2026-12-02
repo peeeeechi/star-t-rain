@@ -276,7 +276,7 @@ export default function EducationSection() {
           <ArrowUpRight size={20} />
         </Link>
         <Link href="/kenreki">
-          研暦 <span>研究の時間を、整える。</span>
+          Telra（研暦） <span>研究の時間を、整える。</span>
           <ArrowUpRight size={20} />
         </Link>
       </div>
